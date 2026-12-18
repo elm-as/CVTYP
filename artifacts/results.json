@@ -1,0 +1,136 @@
+{
+  "audit": {
+    "cells": 581012,
+    "duplicate_rows": 0,
+    "soil_types_used": 40,
+    "classes_present_in_one_area_only": [
+      "Cottonwood/Willow"
+    ],
+    "benchmark_first_rows_balanced": true
+  },
+  "area_class": [
+    {
+      "area": "Rawah",
+      "Spruce/Fir": 105717,
+      "Lodgepole Pine": 146197,
+      "Ponderosa Pine": 0,
+      "Cottonwood/Willow": 0,
+      "Aspen": 3781,
+      "Douglas-fir": 0,
+      "Krummholz": 5101
+    },
+    {
+      "area": "Neota",
+      "Spruce/Fir": 18595,
+      "Lodgepole Pine": 8985,
+      "Ponderosa Pine": 0,
+      "Cottonwood/Willow": 0,
+      "Aspen": 0,
+      "Douglas-fir": 0,
+      "Krummholz": 2304
+    },
+    {
+      "area": "Comanche Peak",
+      "Spruce/Fir": 87528,
+      "Lodgepole Pine": 125093,
+      "Ponderosa Pine": 14300,
+      "Cottonwood/Willow": 0,
+      "Aspen": 5712,
+      "Douglas-fir": 7626,
+      "Krummholz": 13105
+    },
+    {
+      "area": "Cache la Poudre",
+      "Spruce/Fir": 0,
+      "Lodgepole Pine": 3026,
+      "Ponderosa Pine": 21454,
+      "Cottonwood/Willow": 2747,
+      "Aspen": 0,
+      "Douglas-fir": 9741,
+      "Krummholz": 0
+    }
+  ],
+  "kpis": {
+    "random_accuracy": 87.6,
+    "benchmark_accuracy": 76.0,
+    "worst_area_accuracy": 40.6,
+    "best_area_accuracy": 57.7,
+    "random_nearest_neighbour_accuracy": 91.4
+  },
+  "splits": [
+    {
+      "split": "Random 80/20",
+      "train_cells": 464809,
+      "test_cells": 116203,
+      "accuracy_pct": 87.6,
+      "balanced_accuracy_pct": 78.1
+    },
+    {
+      "split": "Benchmark: first 15,120 cells",
+      "train_cells": 15120,
+      "test_cells": 565892,
+      "accuracy_pct": 76.0,
+      "balanced_accuracy_pct": 88.1
+    }
+  ],
+  "areas": [
+    {
+      "held_out_area": "Rawah",
+      "train_cells": 320216,
+      "test_cells": 260796,
+      "accuracy_pct": 57.7,
+      "balanced_accuracy_pct": 42.5,
+      "cells_of_unseen_class_pct": 0.0,
+      "majority_class_share_pct": 56.1
+    },
+    {
+      "held_out_area": "Neota",
+      "train_cells": 551128,
+      "test_cells": 29884,
+      "accuracy_pct": 50.7,
+      "balanced_accuracy_pct": 44.9,
+      "cells_of_unseen_class_pct": 0.0,
+      "majority_class_share_pct": 62.2
+    },
+    {
+      "held_out_area": "Comanche Peak",
+      "train_cells": 327648,
+      "test_cells": 253364,
+      "accuracy_pct": 57.0,
+      "balanced_accuracy_pct": 30.5,
+      "cells_of_unseen_class_pct": 0.0,
+      "majority_class_share_pct": 49.4
+    },
+    {
+      "held_out_area": "Cache la Poudre",
+      "train_cells": 544044,
+      "test_cells": 36968,
+      "accuracy_pct": 40.6,
+      "balanced_accuracy_pct": 30.8,
+      "cells_of_unseen_class_pct": 7.4,
+      "majority_class_share_pct": 58.0
+    }
+  ],
+  "nearest_neighbour": [
+    {
+      "split": "Random 80/20 split",
+      "nearest_neighbour_accuracy_pct": 91.4
+    },
+    {
+      "split": "Rawah held out",
+      "nearest_neighbour_accuracy_pct": 44.4
+    },
+    {
+      "split": "Neota held out",
+      "nearest_neighbour_accuracy_pct": 51.1
+    },
+    {
+      "split": "Comanche Peak held out",
+      "nearest_neighbour_accuracy_pct": 53.0
+    },
+    {
+      "split": "Cache la Poudre held out",
+      "nearest_neighbour_accuracy_pct": 38.8
+    }
+  ]
+}
